@@ -1,0 +1,58 @@
+Source: rust-serde-core
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.56) <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-serde-derive-1.0+default-dev (<< 1.0.230) <!nocheck>,
+ librust-serde-derive-1.0+default-dev (>= 1.0.229) <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ Alexander Kjäll <alexander.kjall@gmail.com>
+Standards-Version: 4.7.4
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/serde-core]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/serde-core
+Homepage: https://serde.rs
+X-Cargo-Crate: serde_core
+X-Cargo-Crate-Version: 1.0.229
+
+Package: librust-serde-core-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ librust-serde-derive-1.0+default-dev (<< 1.0.230),
+ librust-serde-derive-1.0+default-dev (>= 1.0.229)
+Provides:
+ librust-serde-core+alloc-dev (= ${binary:Version}),
+ librust-serde-core+default-dev (= ${binary:Version}),
+ librust-serde-core+rc-dev (= ${binary:Version}),
+ librust-serde-core+result-dev (= ${binary:Version}),
+ librust-serde-core+std-dev (= ${binary:Version}),
+ librust-serde-core+unstable-dev (= ${binary:Version}),
+ librust-serde-core-1-dev (= ${binary:Version}),
+ librust-serde-core-1+alloc-dev (= ${binary:Version}),
+ librust-serde-core-1+default-dev (= ${binary:Version}),
+ librust-serde-core-1+rc-dev (= ${binary:Version}),
+ librust-serde-core-1+result-dev (= ${binary:Version}),
+ librust-serde-core-1+std-dev (= ${binary:Version}),
+ librust-serde-core-1+unstable-dev (= ${binary:Version}),
+ librust-serde-core-1.0-dev (= ${binary:Version}),
+ librust-serde-core-1.0+alloc-dev (= ${binary:Version}),
+ librust-serde-core-1.0+default-dev (= ${binary:Version}),
+ librust-serde-core-1.0+rc-dev (= ${binary:Version}),
+ librust-serde-core-1.0+result-dev (= ${binary:Version}),
+ librust-serde-core-1.0+std-dev (= ${binary:Version}),
+ librust-serde-core-1.0+unstable-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+alloc-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+default-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+rc-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+result-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+std-dev (= ${binary:Version}),
+ librust-serde-core-1.0.229+unstable-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.56~)
+Description: Serde traits only, with no support for derive -- use the `serde` crate instead - Rust source code
+ Source code for Debianized Rust crate "serde_core"
