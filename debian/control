@@ -7,8 +7,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-serde-derive-1.0+default-dev (<< 1.0.230) <!nocheck>,
  librust-serde-derive-1.0+default-dev (>= 1.0.229) <!nocheck>
-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+XSBC-Pexip-Original-Uploaders:
  Alexander Kjäll <alexander.kjall@gmail.com>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/serde-core]
@@ -16,6 +17,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/se
 Homepage: https://serde.rs
 X-Cargo-Crate: serde_core
 X-Cargo-Crate-Version: 1.0.229
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: librust-serde-core-dev
 Architecture: any
